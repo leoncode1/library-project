@@ -1,0 +1,8 @@
+.book-table { border-collapse: collapse; width: 100%; }
+.book-table th, .table td { border: 1px solid #e5e7eb; padding: 8px 10px; text-align: left; }
+.book-table thead { background: #f8fafc; }
+
+
+
+
+
